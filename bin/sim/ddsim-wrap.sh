@@ -25,7 +25,7 @@ if [ -f "$QASM_NL_FILE" ]; then
     QASM_FILE="$QASM_NL_FILE"
 fi
 
-DDSIM_EXE="${SCRIPT_DIR}/../simulators/ddsim/build/apps/mqt-ddsim-simple"
+DDSIM_EXE="${SCRIPT_DIR}/../../simulators/ddsim/build/apps/mqt-ddsim-simple"
 
 TIME_OUTPUT=$( /usr/bin/time -f "MAXMEM=%M\nRUNTIME=%e" "$DDSIM_EXE" --ps --simulate_file "$QASM_FILE" 2>&1 >/dev/null )
 EXIT_CODE=${PIPESTATUS[0]} 

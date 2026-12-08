@@ -62,8 +62,8 @@ if [[ -f "$EVALUATED_ANGLES_FILE" ]]; then
     QASM_FILE="$EVALUATED_ANGLES_FILE"
 fi
 
-MEDUSA_C_DIR="../simulators/medusa-fp/"
-MEDUSA_CXX_DIR="../simulators/medusa-fp-cpp/"
+MEDUSA_C_DIR="../../simulators/medusa-fp/"
+MEDUSA_CXX_DIR="../../simulators/medusa-fp-cpp/"
 
 if [[ $USE_CXX -eq 1 ]]; then
     MEDUSA_DIR="$MEDUSA_CXX_DIR"

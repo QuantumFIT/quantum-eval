@@ -21,7 +21,7 @@ QASM_FILE=$(realpath "$QASM_FILE") || {
 QASM_DIR=$(dirname "$QASM_FILE")
 QASM_BASE=$(basename "$QASM_FILE")
 
-CIRCUITS_ROOT=$(realpath "$SCRIPT_DIR/../circuits/no-measure")
+CIRCUITS_ROOT=$(realpath "$SCRIPT_DIR/../../circuits/sim/no-measure")
 
 QASM_REL="${QASM_FILE#"$CIRCUITS_ROOT/"}"
 
@@ -37,7 +37,7 @@ if [[ -f "$QASM_NL_FILE" ]]; then
 fi
 
 # Quokka-edited variant: preserve subdirectory structure
-# ../circuits/no-measure/quokka-edited/ModifiedRevLib/ab.qasm
+# ../circuits/sim/no-measure/quokka-edited/ModifiedRevLib/ab.qasm
 QUOKKA_EDITED_DIR="$CIRCUITS_ROOT/quokka-edited"
 QUASM_QUOKKA_FILE="$QUOKKA_EDITED_DIR/$QASM_REL"
 if [[ -f "$QUASM_QUOKKA_FILE" ]]; then
@@ -55,7 +55,7 @@ QASM_FILE_ABS=$(realpath "$QASM_FILE") || {
     echo "###memory:NA"
     exit 1
 }
-QUOKKA_DIR="$SCRIPT_DIR/../simulators/quokka"
+QUOKKA_DIR="$SCRIPT_DIR/../../simulators/quokka"
 CONFIG_FILE_ABS=$(realpath "$QUOKKA_DIR/config.json")
 
 cd "$QUOKKA_DIR" || { echo "Error: cannot enter $QUOKKA_DIR" >&2; exit 1; }

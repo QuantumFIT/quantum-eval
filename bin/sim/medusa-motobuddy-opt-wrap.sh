@@ -44,10 +44,10 @@ done
 
 case "$VARIANT" in
     inline)
-        MEDUSA_DIR="${SCRIPT_DIR}/../simulators/medusa-motobuddy-inline"
+        MEDUSA_DIR="${SCRIPT_DIR}/../../simulators/medusa-motobuddy-inline"
         ;;
     inline-lto)
-        MEDUSA_DIR="${SCRIPT_DIR}/../simulators/medusa-motobuddy-inline-lto"
+        MEDUSA_DIR="${SCRIPT_DIR}/../../simulators/medusa-motobuddy-inline-lto"
         ;;
     *)
         echo "Invalid or missing -v variant. Use: inline | inline-lto" >&2
