@@ -1,11 +1,11 @@
 #!/bin/bash
 
-COMBINED_FILE="../bench/no-measure_SL-all.input"
+COMBINED_FILE="../bench/sim/no-measure_SL-all.input"
 
 # empty
 > "$COMBINED_FILE"
 
-INPUT_FILES=("../bench/no-measure_BernsteinVazirani.input" "../bench/no-measure_Feynman.input" "../bench/no-measure_MCToffoli.input" "../bench/no-measure/ModifiedRevLib.input" "../bench/no-measure_MOGrover.input" "../bench/no-measure_Random.input" "../bench/no-measure_RevLib.input")
+INPUT_FILES=("../bench/sim/no-measure_BernsteinVazirani.input" "../bench/sim/no-measure_Feynman.input" "../bench/sim/no-measure_MCToffoli.input" "../bench/sim/no-measure_ModifiedRevLib.input" "../bench/sim/no-measure_MOGrover.input" "../bench/sim/no-measure_Random.input" "../bench/sim/no-measure_RevLib.input")
 
 for f in "${INPUT_FILES[@]}"; do
     cat "$f" >> "$COMBINED_FILE"

@@ -1,9 +1,9 @@
 #!/bin/bash
 
-OUTPUT_DIR="../bench"
+OUTPUT_DIR="../bench/sim"
 mkdir -p "$OUTPUT_DIR"
 
-BASE_DIR="../circuits/no-measure" # base dir of categories
+BASE_DIR="../circuits/sim/no-measure" # base dir of categories
 
 for category in "$BASE_DIR"/*; do
     if [ -d "$category" ]; then
