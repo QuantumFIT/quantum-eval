@@ -2,7 +2,7 @@
 
 show_help() {
 	echo "Usage:"
-	echo "run_bench.sh [options] [BENCHMARK1 BENCHMARK2 ...]"
+	echo "run_sim_bench.sh [options] [BENCHMARK1 BENCHMARK2 ...]"
 	echo ""
 	echo "Runs the given tool on the specified benchmarks."
 	echo "If no benchmark is given, the default suites are:"
@@ -72,7 +72,7 @@ for benchmark in "${benchmarks[@]}"; do
 	echo "Running benchmark $benchmark"
 	FILE_PREFIX="$benchmark-to${s_value}-$tool-$CUR_DATE"
 	TASKS_FILE="$FILE_PREFIX.tasks"
-	cat "$benchmark.input" | ./pycobench -c quantum-sim.yaml -j $j_value -t $s_value --memout $m_value -m "$tool" -o "$TASKS_FILE"
+	cat "sim/$benchmark.input" | ./pycobench -c sim/quantum-sim.yaml -j $j_value -t $s_value --memout $m_value -m "$tool" -o "$TASKS_FILE"
 	tasks_files+=("$TASKS_FILE")
 	echo "$TASKS_FILE" >> tasks_names.txt
 done

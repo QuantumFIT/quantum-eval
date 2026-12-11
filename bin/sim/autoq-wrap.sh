@@ -4,7 +4,7 @@
 
 PRE_FILE="$2"
 QASM_FILE="$1"
-AUTOQ_EXE="../simulators/autoq/build/cli/autoq"  # <-- relative path without leading /
+AUTOQ_EXE="$(dirname "$(readlink -f "$0")")/../../simulators/autoq/build/cli/autoq"
 
 if [[ ! -f "$PRE_FILE" || ! -f "$QASM_FILE" ]]; then
     echo "Usage: $0 <pre_file> <qasm_file>"

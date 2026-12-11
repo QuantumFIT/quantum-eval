@@ -1,6 +1,6 @@
 #!/bin/bash
 
-CIRCUITS_ROOT="../circuits"
+CIRCUITS_ROOT="../circuits/sim"
 
 # Loop over second-level subfolders (measure/no-measure/.../benchmark)
 find "${CIRCUITS_ROOT}" -mindepth 2 -maxdepth 2 -type d | while read -r folder; do

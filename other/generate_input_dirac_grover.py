@@ -2,7 +2,7 @@
 import os
 import sys
 
-def generate_input_file(base_dir="../circuits/dirac-grover", output_file="dirac-grover.input"):
+def generate_input_file(base_dir="../circuits/sim/dirac-grover", output_file="dirac-grover.input"):
     lines = []
 
     for subdir in sorted(os.listdir(base_dir)):
@@ -36,6 +36,6 @@ def generate_input_file(base_dir="../circuits/dirac-grover", output_file="dirac-
 
 
 if __name__ == "__main__":
-    base_dir = sys.argv[1] if len(sys.argv) > 1 else "../circuits/dirac-grover"
+    base_dir = sys.argv[1] if len(sys.argv) > 1 else "../circuits/sim/dirac-grover"
     output_file = sys.argv[2] if len(sys.argv) > 2 else "dirac-grover.input"
     generate_input_file(base_dir, output_file)

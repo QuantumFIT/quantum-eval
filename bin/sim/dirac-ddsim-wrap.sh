@@ -4,7 +4,7 @@
 
 PRE_FILE="$2"
 QASM_FILE="$1"
-DDSIM_EXE="../simulators/dirac-ddsim/ddsim_dirac.py"
+DDSIM_EXE="$(dirname "$(readlink -f "$0")")/../../simulators/dirac-ddsim/ddsim_dirac.py"
 
 if [[ ! -f "$PRE_FILE" || ! -f "$QASM_FILE" ]]; then
     echo "Usage: $0 <pre_file> <qasm_file>"

@@ -34,7 +34,7 @@ if [ -f "$QASM_NL_FILE" ]; then
     QASM_FILE="$QASM_NL_FILE"
 fi
 
-QSYLVAN_EXE="$SCRIPT_DIR/../simulators/qsylvan/build/qasm/run_qasm_on_${QSYLVAN_BACKEND}"
+QSYLVAN_EXE="$SCRIPT_DIR/../../simulators/qsylvan/build/qasm/run_qasm_on_${QSYLVAN_BACKEND}"
 
 # Run with /usr/bin/time to measure memory + runtime
 TIME_OUTPUT=$( /usr/bin/time -f "MAXMEM=%M\nRUNTIME=%e" \
